@@ -1,0 +1,7 @@
+order_id,category,amount,is_returned
+ORD-001,����,1000,0
+ORD-001,����,1000,0
+ORD-002,��װ,200,1
+ORD-003,��װ,-50,0
+ORD-004,�Ҿ�,,0
+ORD-005,����,600,1
